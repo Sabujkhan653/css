@@ -1,0 +1,41 @@
+.blog{
+    background-color: skyblue;
+    box-shadow: 20px 20px 50px rgb(6, 6, 48);
+    margin: 50px;
+    width: 1000px;
+    height: 200px;
+    background-image: url("img/download\ \(13\).jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+}
+article {
+    background-color: #7419a9;
+    text-decoration: bold;
+    text-align: justify;
+    border-bottom: 6px solid black;
+    border-top: 6px solid black;
+    padding: 20px;
+    margin: 20px;
+    spacing: 20px;
+    border-radius: 30px;
+}
+p {
+    text-color: #ffffff;
+    text-decoration: bold;
+    text-align: justify;
+    padding: 20px;
+    }
+#header {
+    background-color:  deepskyblue;
+    background-image: url("img/image1.jpg");
+    background-repeat: x-repeat;
+    background-position: top center;
+    background-size: cover;
+    spacing: 20px;
+    text-align: left;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+} 

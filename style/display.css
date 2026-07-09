@@ -1,0 +1,11 @@
+article {
+    background-color: #d1bbde;
+    text-align: justify;
+    border-top: 6px solid #144fae;
+    padding: 20px;
+    margin: 20px;
+}
+
+h2 {
+    text-align: left;
+}
